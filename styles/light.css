@@ -1,0 +1,29 @@
+:root.theme-light {
+  --background-color: #fff1f7;
+  --background-image: url("../images/cover-image-light.png");
+  --text-color: #353430;
+  --accent-color: #ff8dcb;
+  --section-title-color: #353430;
+  --decor-text-color: #353430;
+  --display-title-color: #ffc2e6;
+  --menu-color: #353430;
+  --menu-hover-color: rgb(53 52 48 / 0.4);
+  --indicator-display: none;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --background-color: #fff1f7;
+    --background-image: url("../images/cover-image-light.png");
+    --text-color: #353430;
+    --accent-color: #ff8dcb;
+    --section-title-color: #353430;
+    --decor-text-color: #353430;
+    --display-title-color: #ffc2e6;
+    --menu-color: #353430;
+    --menu-hover-color: rgb(53 52 48 / 0.4);
+    --indicator-display: none;
+    color-scheme: light;
+  }
+}
